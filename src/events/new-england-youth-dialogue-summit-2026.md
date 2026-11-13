@@ -4,28 +4,31 @@ date: "2026-11-01"
 end_date: "2026-11-01 16:00"
 time: "Sunday, 10:00 AM – 4:00 PM"
 location: "Harvard University — Science Building, Cambridge, MA"
-audience: "High school juniors & seniors and all college students across New England"
-registration_url: "https://docs.google.com/forms/d/e/1FAIpQLSe5SrtZqkDgyFExJ5MwKWPgGkTeUWZEkLVsyL99RkmskQsASA/viewform"
+audience: "High school juniors through college seniors"
 image: "/assets/images/youth-dialogue-summit-2026.jpg"
+gallery:
+  - "/assets/images/youth-dialogue-summit-2026-keynote.jpg"
+  - "/assets/images/youth-dialogue-summit-2026-seminar.jpg"
+  - "/assets/images/youth-dialogue-summit-2026-quiz.jpg"
 categories:
   - Conference & Panels
+  - Interfaith
 tags: [event]
 ---
-**Ideas | Perspectives | Solutions**
+## Building Bridges, Inspiring Future Leaders!
 
-Bringing together high school juniors, seniors, and college students from across New England for meaningful dialogue, connection, and a brighter tomorrow.
+On November 1, 2026, the **Youth Dialogue Summit** brought together approximately **60 students, from high school juniors to college seniors**, at Harvard University for a meaningful day of dialogue, learning, and connection.
 
-### Program
+Through inspiring seminars and interactive workshops, participants explored the importance of interfaith and intercultural dialogue, mutual understanding, respect, and community engagement.
 
-- **Seminars**
-- **Workshops**
-- **Networking**
-- **Dialogue**
-- **Kahoot Competition** — prizes for winners!
-- **Lunch served**
+We extend our heartfelt appreciation to the participating organizations:
 
-### Organizers
+- Boston Education and Counseling
+- Maple Foundation
+- Turkish Cultural Center New Hampshire
+- Peace Islands Institute Connecticut
+- Peace Valley Foundation
 
-Boston Education Counseling, Peace Islands Institute Boston, Peace Islands Institute Connecticut, Peace Valley Foundation, Maple Foundation, and Turkish Cultural Center New Hampshire.
+*Dialogue begins with listening, grows through understanding, and creates lasting connections.* We believe that empowering young people to embrace diversity and build meaningful relationships is an important step toward a more peaceful and inclusive society.
 
-*Youth · Community · Ideas · Leadership · Impact*
+Thank you to all our students, speakers, volunteers, and partner organizations for making this summit a success!

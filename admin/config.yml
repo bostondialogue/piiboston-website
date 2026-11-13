@@ -20,6 +20,7 @@ collections:
       - { label: "Audience", name: "audience", widget: "string", required: false }
       - { label: "Registration link", name: "registration_url", widget: "string", required: false }
       - { label: "Flyer image", name: "image", widget: "image", required: false }
+      - { label: "Photo gallery", name: "gallery", widget: "list", field: { label: "Photo", name: "photo", widget: "image" }, required: false }
       - label: "Categories"
         name: "categories"
         widget: "select"

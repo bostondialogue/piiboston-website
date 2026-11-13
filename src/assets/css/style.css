@@ -203,6 +203,8 @@ section:last-child { border-bottom: none; }
 
 .post-hero-img, .event-flyer { border-radius: 14px; margin-bottom: 24px; max-height: 480px; width: 100%; object-fit: cover; }
 .event-flyer { max-height: none; object-fit: contain; }
+.event-gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 12px; margin: 24px 0; }
+.event-gallery img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 10px; display: block; }
 .event-meta { list-style: none; padding: 18px 22px; margin: 0 0 24px; background: var(--surface); border: 1px solid var(--border); border-radius: 14px; }
 .event-meta li { display: flex; gap: 14px; padding: 6px 0; }
 .event-meta strong { flex: 0 0 82px; color: var(--blue-dark); font-size: 12.5px; text-transform: uppercase; letter-spacing: .04em; padding-top: 2px; }

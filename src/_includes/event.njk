@@ -18,6 +18,11 @@ layout: base.njk
     {% endif %}
     {% if registration_url %}<p><a class="btn btn-blue" href="{{ registration_url }}" target="_blank" rel="noopener">Register Now &rarr;</a></p>{% endif %}
     {{ content | safe }}
+    {% if gallery %}
+    <div class="event-gallery">
+      {% for photo in gallery %}<a href="{{ photo }}" target="_blank" rel="noopener"><img src="{{ photo }}" alt="{{ title }} photo {{ loop.index }}" loading="lazy"></a>{% endfor %}
+    </div>
+    {% endif %}
     {% if categories %}
     <p class="tag-row">
       {% for c in categories %}<span class="tag">{{ c }}</span>{% endfor %}
