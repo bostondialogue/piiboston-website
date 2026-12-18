@@ -59,6 +59,7 @@ nav a:hover, .nav-dropdown > button:hover, nav a.current { color: var(--blue-dar
 .slide { opacity: 0; visibility: hidden; transition: opacity .7s ease, visibility .7s ease; }
 .slide.is-active { opacity: 1; visibility: visible; }
 .slide img { width: 100%; height: 100%; object-fit: cover; }
+.slide-link { display: block; width: 100%; height: 100%; }
 .slide-shade { position: absolute; inset: 0; background: rgba(6, 25, 43, .48); }
 .slide-copy { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 32px 72px; }
 .slide-kicker { margin: 0 0 14px; color: #fff; font-family: 'Poppins', sans-serif; font-size: 18px; font-weight: 500; }
